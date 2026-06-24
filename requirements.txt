@@ -1,0 +1,22 @@
+# DeepSeek Quant — dependency list
+# Primary source: pyproject.toml ([project].dependencies)
+# Install: pip install -r requirements.txt  OR  pip install -e .
+ccxt>=4.0.0
+yfinance>=0.2.0
+vectorbt>=1.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.0.0
+matplotlib>=3.7.0
+loguru>=0.7.0
+pyarrow>=10.0.0
+hmmlearn>=0.3.0
+alpaca-py>=0.30.0
+flask>=3.0.0
+plotly>=5.0.0
+arch>=7.0.0
+cvxpy>=1.5.0
+seaborn>=0.13.0
+psutil>=5.0.0
+schedule>=1.0.0

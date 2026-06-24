@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.venv/
+data/*.parquet
+reports/*.png
+reports/*.log
+reports/report_*.txt
+.DS_Store

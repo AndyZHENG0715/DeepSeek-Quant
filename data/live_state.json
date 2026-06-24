@@ -1,0 +1,21 @@
+{
+  "updated": "2026-06-12T08:59:19.332609",
+  "regime": 0,
+  "regime_label": "BEAR",
+  "alpha_weights": {
+    "bollinger_bands": 0.2,
+    "rsi": 0.15,
+    "grid": 0.15,
+    "bb_rsi_combo": 0.15,
+    "macd": 0.1,
+    "ma_cross_20_50": 0.05,
+    "dual_momentum": 0.05,
+    "cash": 0.15
+  },
+  "vol_warning": "NORMAL",
+  "current_vol": 45.82,
+  "signals": {
+    "macd": -1.0,
+    "bollinger_bands": 1.0
+  }
+}
